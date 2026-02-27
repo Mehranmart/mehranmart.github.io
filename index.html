@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehran Mart | Amazon Seller</title>
+
+<style>
+
+/* ===== GLOBAL ===== */
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:linear-gradient(135deg,#111827,#1f2937);
+  color:#ffffff;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:0 20px;
+}
+
+/* ===== HEADER ===== */
+header{
+  background:#0f172a;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 2px 10px rgba(0,0,0,.3);
+}
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 0;
+}
+
+/* Logo Section */
+.logo-area{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo-box{
+  background:#ffffff;
+  padding:10px 16px;
+  border-radius:14px;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+.logo-box img{
+  height:65px;   /* bigger logo */
+  width:auto;
+}
+
+.brand-text{
+  line-height:1.2;
+}
+
+.brand-text h2{
+  margin:0;
+  font-size:22px;
+  letter-spacing:1px;
+}
+
+.brand-text p{
+  margin:0;
+  font-size:13px;
+  color:rgba(255,255,255,0.7);
+}
+
+/* Nav links */
+nav a{
+  color:#ffffff;
+  text-decoration:none;
+  margin-left:25px;
+  font-weight:600;
+}
+
+nav a:hover{
+  opacity:0.8;
+}
+
+/* ===== HERO ===== */
+.hero{
+  text-align:center;
+  padding:90px 20px 60px;
+}
+
+.hero h1{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:700px;
+  margin:0 auto 30px;
+  font-size:17px;
+  color:rgba(255,255,255,0.85);
+}
+
+.buttons a{
+  padding:14px 24px;
+  border-radius:12px;
+  font-weight:bold;
+  margin:8px;
+  display:inline-block;
+  text-decoration:none;
+}
+
+.btn-primary{
+  background:linear-gradient(90deg,#2563eb,#7c3aed);
+  color:#fff;
+}
+
+.btn-secondary{
+  border:2px solid #ffffff;
+  color:#ffffff;
+}
+
+.buttons a:hover{
+  opacity:0.9;
+}
+
+/* ===== INFO BAR ===== */
+.info{
+  margin-top:40px;
+  font-size:15px;
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+/* ===== FEATURES ===== */
+.features{
+  padding:60px 0;
+  background:#111827;
+}
+
+.feature-box{
+  background:#1f2937;
+  padding:25px;
+  margin-bottom:20px;
+  border-radius:16px;
+  text-align:center;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center;
+  padding:25px 0;
+  background:#0f172a;
+  font-size:14px;
+  margin-top:40px;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:900px){
+
+.hero h1{
+  font-size:28px;
+}
+
+.logo-box img{
+  height:50px;
+}
+
+.nav{
+  flex-direction:column;
+  gap:15px;
+}
+
+nav a{
+  margin-left:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+
+    <!-- Logo + Brand -->
+    <div class="logo-area">
+
+      <div class="logo-box">
+        <!-- make sure file name matches exactly -->
+        <img src="assets/mm.png" alt="Mehran Mart Logo">
+      </div>
+
+      <div class="brand-text">
+        <h2>MEHRAN MART</h2>
+        <p>Shop the Mehran Way — Effortless, Everywhere</p>
+      </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <h1>Smart Amazon Selling Made Simple</h1>
+  <p>
+    Mehran Mart delivers quality products with optimized Amazon listings,
+    professional branding, and responsive customer support.
+  </p>
+
+  <div class="buttons">
+    <a href="contact.html" class="btn-primary">Contact Sales</a>
+    <a href="about.html" class="btn-secondary">Learn More</a>
+  </div>
+
+  <div class="info">
+    <div><strong>Email:</strong> sales@mehranmart.net</div>
+    <div><strong>Phone:</strong> 267-265-1081</div>
+    <div><strong>Location:</strong> Philadelphia, PA</div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container">
+
+    <div class="feature-box">
+      <h3>Amazon Expertise</h3>
+      <p>Optimized listings and strong marketplace positioning.</p>
+    </div>
+
+    <div class="feature-box">
+      <h3>Reliable Quality</h3>
+      <p>Products selected carefully for customer satisfaction.</p>
+    </div>
+
+    <div class="feature-box">
+      <h3>Fast Support</h3>
+      <p>Quick responses and professional communication.</p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> Mehran Mart. All rights reserved.
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
